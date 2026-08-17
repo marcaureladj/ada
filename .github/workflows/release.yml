@@ -37,7 +37,7 @@ jobs:
         run: pnpm -r build
 
       - name: Create Release Pull Request or Publish to NPM
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           version: pnpm changeset version
           publish: pnpm changeset publish
