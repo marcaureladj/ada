@@ -33,7 +33,7 @@
     "pre-commit": "pnpm lint && pnpm typecheck"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.27.9",
+    "@changesets/cli": "^3.0.0",
     "@types/node": "^22.7.5",
     "oxlint": "^0.11.0",
     "prettier": "^3.3.3",
